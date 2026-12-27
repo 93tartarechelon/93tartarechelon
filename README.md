@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+## Topics I enjoy
+
+- Python and automation
+- Backend APIs
+- Clean and readable code
+
+*Logged on 2026-12-27 (round 1).*
